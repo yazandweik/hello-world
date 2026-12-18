@@ -1,1 +1,3 @@
-print("Hello World!")
+python hello.py
+name = input("What is your name? ")
+print(f"Hello {name}!")
